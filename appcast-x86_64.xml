@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>拾贝</title>
+        <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: XxbNarkCMKamESomyIOsdMMu8m+BWhlGyRv5eSEHUTOH3ueJ9D0ThmnytnY6jhOQwCfTXIzPmI8knE/9jRrtAQ==
+length: 529
+-->

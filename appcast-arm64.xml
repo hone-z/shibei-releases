@@ -24,7 +24,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - 截图支持单个或平铺水印，可调字体、角度、透明度和间距。
 - 识字和翻译可朗读全文或选段，可按语言选择音色或前往系统设置下载。自动模式优先选用高音质声音。
 - 编辑器、图片预览、播放器和计算器可独立显示在程序坞，用 ⌘Tab 切换。退出拾贝后也能从固定图标启动工具。
-- 支持自动或手动检查更新，可接收测试版。发现新版可立即更新、稍后提醒或跳过。
+- 支持自动或手动检查更新。发现新版可立即更新、稍后提醒或跳过。
 
 **优化**
 
@@ -49,6 +49,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: eeYyilTK749JaDSW1p/dUZNwp1vKwylj593KlBJYUZ3PzHgDtZRXn5OKvRi+lPqNjtZEOm6QPq45etU5FzJ4BA==
-length: 3687
+edSignature: TC76dG1sS3W9ZD9c+Sm2RJcSq1xgHcp9TvXhvahPP9WyjuJmScAXziUFYyUK4PXPlwqhk/LEwav8PCRaShr5DA==
+length: 3666
 -->

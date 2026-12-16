@@ -7,6 +7,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.4.5</title>
+            <pubDate>Wed, 16 Dec 2026 14:24:11 +0800</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- Markdown 支持在正文和大纲中折叠章节，可按标题级别批量折叠、全部展开或收起。查找和跳转会自动展开目标章节。
+- 支持行内和独立的 LaTeX 数学公式，选中文字后可直接转为公式。
+- 新增 Mermaid 图表，内置流程图、时序图、类图、状态图和饼图模板，支持源码高亮。
+
+**优化**
+
+- 公式和图表可离线预览。在即时排版中点按即可编辑源码，打印和导出 PDF 时保留排版，并包含折叠的正文。
+- 所有用户共用一个更新渠道。「关于软件」保留手动检查按钮和自动检查开关。
+
+**修复**
+
+- 修复 Markdown 分栏预览中，编辑区滚动到文末时预览区偶尔未跟到底的问题。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.5/Shibei-0.4.5-Dev-Universal.dmg" length="54693827" type="application/octet-stream" sparkle:edSignature="SX7Yao5w6tBAQLrt68Zs2G9G11IhYgIPXWStpr9HhEZNgXhz7KaB8gETJ/raxIXpSY+S5SP7zyK9D2joBSOXAg=="/>
+        </item>
+        <item>
             <title>0.4.4</title>
             <pubDate>Wed, 16 Dec 2026 13:46:45 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -49,6 +72,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: TC76dG1sS3W9ZD9c+Sm2RJcSq1xgHcp9TvXhvahPP9WyjuJmScAXziUFYyUK4PXPlwqhk/LEwav8PCRaShr5DA==
-length: 3666
+edSignature: 0w1hs+yTw/R9bfIfDp0jMyus9AZdssIZnalHk3/eBjn0C6u6A+Fz3JYE5OmNhaPGwgMi6Oj8Sk4HcG5R7e5dDA==
+length: 5117
 -->

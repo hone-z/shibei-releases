@@ -7,6 +7,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.4.6</title>
+            <pubDate>Wed, 16 Dec 2026 14:53:36 +0800</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**优化**
+
+- 拾贝与 Markdown 编辑器、图片预览、音视频播放器和计算器共用一份核心代码，安装后占用空间从约 163 MB 降至 50.4 MB，减少约 69%。四个工具仍可独立打开，并保留各自的程序坞图标。
+- 更新包从约 54.7 MB 缩小至 21.6 MB，下载量减少约 61%。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.6/Shibei-0.4.6-Dev-Universal.dmg" length="21557930" type="application/octet-stream" sparkle:edSignature="yL6Wvk4hjv6nizcedfpaGzA5/DnHvAAHITbC6t7NMKolU7x0jxK0902MfuYblNeCKANSXDhQ5skgst+SOVI/Ag=="/>
+        </item>
+        <item>
             <title>0.4.5</title>
             <pubDate>Wed, 16 Dec 2026 14:24:11 +0800</pubDate>
             <sparkle:version>10</sparkle:version>
@@ -72,6 +85,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0w1hs+yTw/R9bfIfDp0jMyus9AZdssIZnalHk3/eBjn0C6u6A+Fz3JYE5OmNhaPGwgMi6Oj8Sk4HcG5R7e5dDA==
-length: 5117
+edSignature: nqqY5UhnPgs6GCTAhFTXbThDAvXwWj4308jziD97wnMzV2uBh6TO2hxRa3xioL7ro8b2qR1TirL6xENvxPr6Cw==
+length: 6142
 -->

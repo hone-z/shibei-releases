@@ -13,15 +13,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:version>9</sparkle:version>
             <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- 新增应用内更新，支持直接下载、安装并重启拾贝。
-- 发现新版本时，可以稍后提醒或跳过此版本。
-- 可在「关于软件」中设置自动检查更新和接收测试版更新。
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- Markdown 编辑器支持即时排版、分栏预览和源码编辑，可按大纲跳转、专注写作、查找替换和导出 PDF。
+- 按 ⌥E 独立录音，可录系统声音、麦克风或混录，支持暂停续录和最小化录音。
+- 按 ⌥F 打开贴图库，双击即可把最近的贴图重新贴到桌面，重启后也能找回。
+- 截图可添加单个或平铺的文字水印，自定义字体、角度、透明度和间距。
+- 识字和翻译结果可朗读全文或选中文字，支持按语言选择音色。
+- 编辑器、图片预览、音视频播放器和计算器可独立显示在程序坞，用 ⌘Tab 切换。
+- 支持自动或手动检查更新，也可接收测试版。发现新版时可立即更新、稍后提醒或跳过。
+
+**优化**
+
+- 播放器支持音频和视频混合播放，听录音时可拖动波形定位、快进快退或调节倍速。
+- 录屏和录音可分别指定麦克风并记住声源。指定设备断开时不会自动换用其他麦克风。
+- 截图高亮可选矩形、圆角矩形或椭圆，并能调节外围阴影深浅。
+- 文字、序号和框选说明可选本机字体，序号说明可单独拖动换边，框选标注的箭尖可固定在框边指定位置。
+- 点击原文或译文，两栏会同时高亮对应段落。
+- 编辑器、图片预览、播放器、计算器和悬浮网页支持贴边分屏。计算器关闭独立图标后可置顶。
+- 统一多处工具栏的图标和字号，精简「关于软件」的版本信息。
+
+**修复**
+
+- 修复屏幕空间较小时，截图标注选项可能超出屏幕、字号难以选择的问题。
+- 修复长截图高度达到五位数时，操作提示可能显示不全的问题。
 ]]></description>
             <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.4/Shibei-0.4.4-Dev-Universal.dmg" length="52013352" type="application/octet-stream" sparkle:edSignature="LLBzVrZaDWr2/CpymolOB1tKbU0GVPRPZmuAbGJ7H1vhfe2xfEIcgp1+MREivkWtqdGAUeHsTKkkRa+p1VwABg=="/>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: uFUnXZitzBvxyPwax/JwuyP+YPqf8ALOhmuPve428OsQGIgPufpuSsGUqeGGQSCT7RIlY4s4c5SzTTgeCobtCQ==
-length: 1497
+edSignature: rbEvLdUwk7yjxqoXEiElcgmauzMPWPl8LfoRexZErIo64O2wANVam4YFweUK+UU6atAmY5/WG/mIEFHVhGrvBA==
+length: 3014
 -->

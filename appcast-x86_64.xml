@@ -7,6 +7,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.4.8</title>
+            <pubDate>Thu, 17 Dec 2026 13:59:05 +0800</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.4.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- **记事本**　可从菜单栏或访达打开纯文本和日志，支持独立程序坞图标和多标签编辑。可调整字号、切换自动换行、查看行列位置并跳转到指定行。自动在本机保留草稿和光标位置，支持恢复已关闭的草稿。
+- **查找与替换**　记事本支持区分大小写、正则表达式和批量替换。拖选文字会标出相同片段，双击字段可匹配完整字段。
+- **大文件阅读**　记事本分段只读打开 8 MiB 及以上的文本，日志默认定位到末尾。支持连续滚动、按进度或行号跳转、跨段复制和全文查找替换。替换结果可另存，确认后才会覆盖原文件。
+- **JSON 工具**　在记事本中可对选区或全文进行格式化、压缩，支持解开转义字符串、定位语法错误和一步撤销。
+- **Markdown 多标签与文件夹**　可同时打开多篇文档，拖动标签排序、拆分或合并窗口。在侧栏可浏览文件夹、搜索子目录中的文档、新建或重命名文件和文件夹。改名时保留未保存的编辑。
+- **自动目录与章节链接**　插入 `[TOC]` 可生成随标题更新的目录。支持复制、插入章节链接，点击目录项可跳转并展开折叠章节。打印和导出 PDF 时目录自动分页。
+- **编辑器设置**　在记事本或 Markdown 编辑器按 ⌘, 直达各自的设置，可指定保存目录，或在每次保存时选择位置。首次保存或另存后可自动在访达中显示文件。可设置纯文本、日志和 Markdown 的默认打开应用。三类文件各有独立图标。
+- **窗口还原**　用贴边分屏将窗口拖到顶部放大后，向下拖动标题栏即可恢复原尺寸，继续拖到屏幕边缘仍可分屏。
+
+**优化**
+
+- 截图工具栏把马赛克、高亮、放大镜和水印收进「更多工具」。当前工具有勾选标记，添加水印后会显示小圆点，可用方向键和回车选择，按 Esc 收起菜单。
+
+**修复**
+
+- 修复录屏边框等透明窗口遮挡时，贴边分屏可能选错窗口的问题。独立工具窗口也会跟随拾贝的分屏设置。
+- 修复带 UTF-8 编码标记的 Markdown 文档可能误报外部修改、保存后丢失编码标记的问题。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.8/Shibei-0.4.8-Dev-Universal.dmg" length="26154950" type="application/octet-stream" sparkle:edSignature="faT3XXLS/jsMUihSWTPY/ODoZZm3oXVG8n3IO3P6f9BrpqVbGgVOr8S3+bBNhcOqDdfCHMJroo9EICHWrgawBA=="/>
+        </item>
+        <item>
             <title>0.4.7</title>
             <pubDate>Wed, 16 Dec 2026 15:16:31 +0800</pubDate>
             <sparkle:version>12</sparkle:version>
@@ -31,29 +59,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - 更新包从约 54.7 MB 缩小至 21.6 MB，下载量减少约 61%。
 ]]></description>
             <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.6/Shibei-0.4.6-Dev-Universal.dmg" length="21557930" type="application/octet-stream" sparkle:edSignature="yL6Wvk4hjv6nizcedfpaGzA5/DnHvAAHITbC6t7NMKolU7x0jxK0902MfuYblNeCKANSXDhQ5skgst+SOVI/Ag=="/>
-        </item>
-        <item>
-            <title>0.4.5</title>
-            <pubDate>Wed, 16 Dec 2026 14:24:13 +0800</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**新增**
-
-- Markdown 支持在正文和大纲中折叠章节，可按标题级别批量折叠、全部展开或收起。查找和跳转会自动展开目标章节。
-- 支持行内和独立的 LaTeX 数学公式，选中文字后可直接转为公式。
-- 新增 Mermaid 图表，内置流程图、时序图、类图、状态图和饼图模板，支持源码高亮。
-
-**优化**
-
-- 公式和图表可离线预览。在即时排版中点按即可编辑源码，打印和导出 PDF 时保留排版，并包含折叠的正文。
-- 所有用户共用一个更新渠道。「关于软件」保留手动检查按钮和自动检查开关。
-
-**修复**
-
-- 修复 Markdown 分栏预览中，编辑区滚动到文末时预览区偶尔未跟到底的问题。
-]]></description>
-            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.5/Shibei-0.4.5-Dev-Universal.dmg" length="54693827" type="application/octet-stream" sparkle:edSignature="SX7Yao5w6tBAQLrt68Zs2G9G11IhYgIPXWStpr9HhEZNgXhz7KaB8gETJ/raxIXpSY+S5SP7zyK9D2joBSOXAg=="/>
         </item>
         <item>
             <title>0.4.4</title>
@@ -98,6 +103,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: CeMEl2oTB3Em802KcPIiNNT09XvxRKRIVhCozS9Clqb+6hhvQs/F0Q6Qnrak7wQ49UsFI/GbjfOK+WZ1O7HTBw==
-length: 7111
+edSignature: PvjE0nVgPa8pfcJPD5H7IcyT3zbPmZgjsx5nzdBNyg9leHZAgRGs2nPhnoTLtsHvsRfk4wZArafdfshuAoCKBg==
+length: 8635
 -->

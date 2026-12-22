@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.5.1</title>
+            <pubDate>Tue, 22 Dec 2026 11:58:46 +0800</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- **演讲模式**　按 ⌥R 或从菜单栏开始演讲。可突出指针、显示点击波纹、开启带拖尾的激光笔。按住左 ⌥ 聚焦指针，再按住 ⇧ 放大局部画面。也可框选固定亮区，移动或缩放后仍能操作框内的应用。
+- **屏幕标注**　演讲时按住右 ⌥ 拖动，笔迹会在 3 秒后淡出。也可画箭头、矩形或使用荧光笔，自定义颜色和笔宽。清除后 3 秒内可撤销，结束演讲后不保留标注。
+- **演讲工具栏与快捷键**　工具栏可收起、拖动和贴边吸附。可在设置中自定义按键和触发方式。截图、框选识别或录屏时会暂时隐藏演讲工具，演讲期间暂缓弹出更新提醒。
+- **截图自动去水印**　在「更多工具」中可识别并去除重复斜排的浅灰水印，支持纯色、细纹、表格和插画等背景。按 Esc 取消，按 ⌘Z 撤销。选择「恢复原水印」可保留后续标注。
+- **Emoji 贴纸**　新增 24 款表情贴纸。可用左右方向键切换「标注」和「Emoji」，下次打开时保留上次选择的分类。
+- **记事本 JSON 折叠**　点击行号旁的箭头可折叠多行对象和数组，包括日志中的 JSON。查找或跳转时自动展开目标位置，复制和保存时保留完整内容。
+
+**优化**
+
+- **记事本保存方式变更**　记事本不再自动保存或恢复草稿。**升级前请先将需要保留的旧草稿保存为文件。** 关闭标签或退出时，未保存的文档会提示「保存」「不保存」或「取消」。
+- 改进 Markdown 源码视图折叠文末章节时的行号和行高显示。
+
+**修复**
+
+- 修复从终端复制 JSON 时，键名或字符串被换行截断导致格式化失败的问题。若还有其他语法错误，仍会标出原文中的错误位置。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.1/Shibei-0.5.1-Dev-Universal.dmg" length="26807373" type="application/octet-stream" sparkle:edSignature="q+M//cdq+nTBluc/Fp5f070oEtYBQni0nTKGi5MktQftMBI6ipRi0i3FhGVmZxueYh0NXOxhqwvcbMq31dgTCw=="/>
+        </item>
+        <item>
             <title>0.4.9</title>
             <pubDate>Fri, 18 Dec 2026 15:11:11 +0800</pubDate>
             <sparkle:version>14</sparkle:version>
@@ -63,19 +89,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.8/Shibei-0.4.8-Dev-Universal.dmg" length="26154950" type="application/octet-stream" sparkle:edSignature="faT3XXLS/jsMUihSWTPY/ODoZZm3oXVG8n3IO3P6f9BrpqVbGgVOr8S3+bBNhcOqDdfCHMJroo9EICHWrgawBA=="/>
         </item>
         <item>
-            <title>0.4.7</title>
-            <pubDate>Wed, 16 Dec 2026 15:16:31 +0800</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.4.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**修复**
-
-- 在 macOS 27 上，点击菜单栏里的拾贝图标后，「截图」「贴图库」「录屏」等菜单项会重新显示图标。
-- 修复 macOS 27 上 Markdown 编辑器「插入」菜单以及「导出 PDF」「打印」选项的图标缺失问题。
-]]></description>
-            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.7/Shibei-0.4.7-Dev-Universal.dmg" length="21561513" type="application/octet-stream" sparkle:edSignature="YMlpJEm6ie09VOvehlzuC9kHztcDJ0QzDEGdlXNNfhdeGIvOKZ9hkx5IdgDek6i/qLy9AMPElDBM19VGd5nwAw=="/>
-        </item>
-        <item>
             <title>0.4.4</title>
             <pubDate>Wed, 16 Dec 2026 13:46:46 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -118,6 +131,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: tuz50EuN8lhqOg2G+tgexPn1V7kTU+qS8atgBd1GAllU3SSv4uo0IzPAy9dlXpuBVUl4d48WdWkZvnnGf/vZCA==
-length: 10499
+edSignature: usR3Riyx5rxYDQOzfD7BbGfAkz8Ot7lnp1j+pUEhEmk/eU15cJfL1JgW1We4fLjst72Rh0QjxL1hVhoeFmarDQ==
+length: 12071
 -->

@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.5.2</title>
+            <pubDate>Wed, 23 Dec 2026 15:52:15 +0800</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- **访达超级右键**　在「设置 → 超级右键 → 管理扩展…」中启用「拾贝超级右键」。右键点按访达空白处或文件夹，即可新建纯文本、Excel、Word 或 Markdown 文件。重名时自动编号，可按需隐藏文件类型。
+- **批量文件操作**　可批量拷贝名称或完整路径，每项一行。右键点按空白处可拷贝当前文件夹的信息。在「发送文件到」中，可将文件和文件夹复制或移动到常用目录，也可临时选择目标。重名时不覆盖，文件处理中退出拾贝会有提示。
+- **快速进入**　从访达右键菜单用拾贝记事本或 Markdown 编辑器打开文档，直接在 Markdown 侧栏浏览文件夹，或用终端、Tabby 进入对应目录。可单独隐藏各入口，未安装的应用自动隐藏。
+- **鼠标侧键**　在「设置 → 鼠标增强」中，可分别设置侧键 4、5 的点按和拖移操作。支持显示桌面、切换空间、打开调度中心、查看应用窗口及后退和前进。拖移切换空间或查看窗口时可跟手预览，松手时进度达到 20% 即确认，拖回可取消。
+- **滚轮增强**　普通鼠标滚轮支持三档平滑滚动、方向反转和 0.5 至 3 倍速度。连续快滚后逐渐减速，反向滚动或点击鼠标可打断滑行。可在 Safari 中用水平滚轮后退或前进，触控板保持原有行为。
+- **鼠标增强开关**　可暂停并保留侧键和滚轮配置，也可恢复默认值。
+- **SQL 脚本**　可在记事本设置中单独指定 .sql 文件的系统默认打开应用。
+
+**优化**
+
+- 侧键快捷键与鼠标增强设置冲突时会提示。带修饰键的组合仍可使用，暂停鼠标增强也不会停用单独绑定的快捷键。
+- 截图工具栏缩短了「说明」「箭头」「更多」「更新」等按钮的文字，悬停可查看完整名称。切换工具时按钮位置保持不变，原「自动去水印」和「恢复原水印」简化为「去水印」和「还原」。
+
+**修复**
+
+- 修复编辑截图或贴图文字时，置顶贴图可能挡住输入框或截获鼠标点击的问题。中文输入法候选窗仍可正常显示。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.2/Shibei-0.5.2-Dev-Universal.dmg" length="27331869" type="application/octet-stream" sparkle:edSignature="TB6mItq2Wq+rtumCE6yTnezetmqo0R/Y+VR/+k68gGUAqF9HmeM3AjXtGkfxNLNVLf63Mw/ZZlvIw/CyIYaJAQ=="/>
+        </item>
+        <item>
             <title>0.5.1</title>
             <pubDate>Tue, 22 Dec 2026 11:58:45 +0800</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -61,34 +88,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.9/Shibei-0.4.9-Dev-Universal.dmg" length="26486627" type="application/octet-stream" sparkle:edSignature="h0NVEEXNJPz76TRzM6xWqmv5m5bqoZ5QYpLiZI/SS3Azhddl5szumbwlFVVnRrcAjemfELevmtrNrhKIAph4Dw=="/>
         </item>
         <item>
-            <title>0.4.8</title>
-            <pubDate>Thu, 17 Dec 2026 13:59:04 +0800</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.4.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**新增**
-
-- **记事本**　可从菜单栏或访达打开纯文本和日志，支持独立程序坞图标和多标签编辑。可调整字号、切换自动换行、查看行列位置并跳转到指定行。自动在本机保留草稿和光标位置，支持恢复已关闭的草稿。
-- **查找与替换**　记事本支持区分大小写、正则表达式和批量替换。拖选文字会标出相同片段，双击字段可匹配完整字段。
-- **大文件阅读**　记事本分段只读打开 8 MiB 及以上的文本，日志默认定位到末尾。支持连续滚动、按进度或行号跳转、跨段复制和全文查找替换。替换结果可另存，确认后才会覆盖原文件。
-- **JSON 工具**　在记事本中可对选区或全文进行格式化、压缩，支持解开转义字符串、定位语法错误和一步撤销。
-- **Markdown 多标签与文件夹**　可同时打开多篇文档，拖动标签排序、拆分或合并窗口。在侧栏可浏览文件夹、搜索子目录中的文档、新建或重命名文件和文件夹。改名时保留未保存的编辑。
-- **自动目录与章节链接**　插入 `[TOC]` 可生成随标题更新的目录。支持复制、插入章节链接，点击目录项可跳转并展开折叠章节。打印和导出 PDF 时目录自动分页。
-- **编辑器设置**　在记事本或 Markdown 编辑器按 ⌘, 直达各自的设置，可指定保存目录，或在每次保存时选择位置。首次保存或另存后可自动在访达中显示文件。可设置纯文本、日志和 Markdown 的默认打开应用。三类文件各有独立图标。
-- **窗口还原**　用贴边分屏将窗口拖到顶部放大后，向下拖动标题栏即可恢复原尺寸，继续拖到屏幕边缘仍可分屏。
-
-**优化**
-
-- 截图工具栏把马赛克、高亮、放大镜和水印收进「更多工具」。当前工具有勾选标记，添加水印后会显示小圆点，可用方向键和回车选择，按 Esc 收起菜单。
-
-**修复**
-
-- 修复录屏边框等透明窗口遮挡时，贴边分屏可能选错窗口的问题。独立工具窗口也会跟随拾贝的分屏设置。
-- 修复带 UTF-8 编码标记的 Markdown 文档可能误报外部修改、保存后丢失编码标记的问题。
-]]></description>
-            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.8/Shibei-0.4.8-Dev-Universal.dmg" length="26154950" type="application/octet-stream" sparkle:edSignature="faT3XXLS/jsMUihSWTPY/ODoZZm3oXVG8n3IO3P6f9BrpqVbGgVOr8S3+bBNhcOqDdfCHMJroo9EICHWrgawBA=="/>
-        </item>
-        <item>
             <title>0.4.4</title>
             <pubDate>Wed, 16 Dec 2026 13:46:45 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -131,6 +130,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GSDM7i/3/o0m6mWttZhKPi1SIXwYDjyBPTNzPYz01A60pKVvEXXW6659EejYpyISMXRmIl8gXGTQWAC7x9DYCQ==
-length: 12071
+edSignature: R82CZvuNVtceH97rxXJaYjsi4AcUGjhdjzubFr9J9tTJ9hLTTki+5hHGOIFUJ3QRNlcqx83TRmwVkbcC4pyoCA==
+length: 12002
 -->

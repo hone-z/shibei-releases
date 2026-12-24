@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.5.3</title>
+            <pubDate>Thu, 24 Dec 2026 17:04:16 +0800</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- **录音实时转写**　支持通义听悟中文转写，可区分说话人、修改姓名，收起或展开实时记录。默认关闭，只有为本次录音勾选「实时转写」后，才会将所选声源发送至阿里云，按账号套餐计费。可在「设置 → 录音」配置或移除本机钥匙串中的凭证。
+- **对照文字回听**　转写以明文保存在录音旁的 .shibei.json 文件中。保存成功后自动打开播放器，支持离线查看、跟随播放高亮、点击句子跳转和一起重命名两个文件。转写中断不影响录音。保存时会避开已有的同名转写，回放时会核对音频内容，避免关联到错误的记录。
+- **文件夹图标**　在访达右键菜单中可批量更换或恢复文件夹图标。内置 16 款预设，支持导入 PNG、JPEG、ICNS，勾选常用图标、拖动排序和双击改名。恢复默认设置会保留导入的图标。「全部图标」浮窗可固定。
+- **文件整理**　可按文件名新建文件夹并将文件移入，或确认后解散文件夹，将内容（含隐藏项目）移到上一级，再将原文件夹移入废纸篓。还可将文件或文件夹的快捷方式发送到桌面。
+- **文件校验值**　支持 MD5、SHA-1、SHA-256 和 SHA-512。可自动复制指定结果、查看和复制全部、粘贴校验值比对。浮窗可置顶，按 Esc 取消计算。
+- **常用目录**　在桌面或访达空白处右键可快速打开常用目录，也可直接添加或移除目录。打开、移动和复制共用同一列表，首次加入桌面、下载和文稿，保留原有目录。
+- **设置搜索**　可按页面名称或功能关键词筛选设置，按回车进入首个匹配页面。
+
+**优化**
+
+- 「超级右键」更名为「右键菜单」，按文件操作、快捷操作与目录、新建与打开分组。可单独隐藏菜单项。「移动到」和「复制到」默认分开，也可合并为「发送文件到」。
+- 设置侧栏按用途分组，可从功能页跳转到快捷键设置，对照默认和当前组合。分屏、鼠标和演讲工具增加图示，截图辅助选项可直接点击图例开关。标注样式与程序坞图标可预览，计算器设置精简了数字和货币示例。
+- 去水印支持浅色表格上等距平铺的淡蓝水印，改善聊天气泡或截图边缘遮住部分双行水印时的修复效果。
+
+**修复**
+
+- 修复录屏倒计时、录制、暂停和保存期间无法启动截图的问题。录屏框选和配置期间仍会防止重复框选。
+- 修复点选录音面板、录屏控制条和窗口附属弹框时可能选中下方窗口或多截边框的问题。按 Esc 只取消截图，保留原窗口和操作状态。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.3/Shibei-0.5.3-Dev-Universal.dmg" length="32257882" type="application/octet-stream" sparkle:edSignature="2AQ6lD2+RFK34pPEmCqOV53z6l41ZjgysR6HIk7bNkVmQiJMG6wOx8yx2qynypXHYd8E4WCdcR9sx+WKz0swDg=="/>
+        </item>
+        <item>
             <title>0.5.2</title>
             <pubDate>Wed, 23 Dec 2026 15:52:15 +0800</pubDate>
             <sparkle:version>17</sparkle:version>
@@ -60,34 +89,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.1/Shibei-0.5.1-Dev-Universal.dmg" length="26807373" type="application/octet-stream" sparkle:edSignature="q+M//cdq+nTBluc/Fp5f070oEtYBQni0nTKGi5MktQftMBI6ipRi0i3FhGVmZxueYh0NXOxhqwvcbMq31dgTCw=="/>
         </item>
         <item>
-            <title>0.4.9</title>
-            <pubDate>Fri, 18 Dec 2026 15:11:10 +0800</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.4.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**新增**
-
-- **录屏按键提示**　开启后，录制区域和成片会显示最近三组按键，连按同一键会合并计数。默认仅显示快捷键，关闭「仅快捷键」后，其他应用中的普通按键也会录入。可预览并调整位置、大小、透明度和停留时间。
-- **录屏放大镜**　镜片跟随鼠标放大局部画面。可预览并调整倍率、大小、形状和边框。录制中可随时开关放大镜，开启后本次录制不再聚焦。
-- **手动聚焦**　录屏选择「手动」后，按住右侧 ⌥ Option 放大鼠标所在区域，松开平滑回到全景。可固定位置或跟随鼠标，也可自定义按键或组合键。聚焦时控制栏会显示「聚焦中」。
-- **录屏指针效果**　可分别开启指针高亮和点击水纹，颜色随背景明暗调整。同时开启时，圆底会在按下时收紧、松开后回弹。MP4 和 GIF 共用设置。
-- **记事本串联多行**　从工具栏、编辑菜单或右键菜单将选区或全文合并为一行，自动跳过空行并去掉首尾空白。可自定义分隔符和引号，预览后确认，支持一步撤销。
-
-**优化**
-
-- 截图时可直接点选拾贝的独立工具和置顶窗口，包括记事本、Markdown 编辑器、图片预览、音视频播放器和计算器。悬浮网页、贴图库、文字结果、剪贴板历史、常用语、录音面板和设置窗口也可点选。
-- 截图「更多工具」直接显示当前工具的图标和名称，再次点击可切换工具。截图和录屏的下拉菜单更紧凑，录屏工具栏会分别标出已开启的功能和当前展开的菜单。
-- 记事本窗口变窄时，「自动换行」会收为图标，为其他工具留出空间。
-- 贴边分屏会在本机记住需要兼容处理的应用。下次从顶部放大状态下拖时，同一应用的新窗口也能沿用，重启拾贝后仍有效。
-
-**修复**
-
-- 修复截图时，覆盖桌面且允许鼠标穿透的悬浮层可能挡住下方窗口，导致无法选中目标窗口的问题。
-- 修复部分应用从顶部放大状态下拖时，窗口可能重新撑大、偏离鼠标或在松手时跳动的问题。
-]]></description>
-            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.4.9/Shibei-0.4.9-Dev-Universal.dmg" length="26486627" type="application/octet-stream" sparkle:edSignature="h0NVEEXNJPz76TRzM6xWqmv5m5bqoZ5QYpLiZI/SS3Azhddl5szumbwlFVVnRrcAjemfELevmtrNrhKIAph4Dw=="/>
-        </item>
-        <item>
             <title>0.4.4</title>
             <pubDate>Wed, 16 Dec 2026 13:46:45 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -130,6 +131,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: R82CZvuNVtceH97rxXJaYjsi4AcUGjhdjzubFr9J9tTJ9hLTTki+5hHGOIFUJ3QRNlcqx83TRmwVkbcC4pyoCA==
-length: 12002
+edSignature: jScvtSB2mfVe9vpWWWpzzlKNvL3QnARbTbV9Q03QvJLb6kW1SkBzMqntNJRGPl/ZnwB4Til6Thg31XVlkrrXDA==
+length: 12569
 -->

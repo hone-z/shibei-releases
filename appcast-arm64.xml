@@ -7,6 +7,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.5.4</title>
+            <pubDate>Fri, 25 Dec 2026 13:53:45 +0800</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- **访达新建文件夹**　在单个普通文件夹上右键选「新建文件夹」，即可在里面创建并选中子文件夹。重名自动编号。已授权辅助功能时可直接输入名称，否则按回车改名。可在「右键菜单 → 新建与打开」单独隐藏此项。
+- **工具栏仅显示图标**　在「设置 → 通用」关闭「显示工具栏文字描述」，截图、录屏和演讲模式的一级工具栏就会只显示图标。悬停可查看功能说明，拾贝会记住你的选择。
+- **一键恢复快捷键**　可一次恢复所有全局快捷键。确认前可取消，恢复时保留演讲模式内的快捷键和鼠标增强设置。默认组合被占用时保留原绑定。
+
+**优化**
+
+- **快捷键录入**　点击当前快捷键，直接按下键盘组合或鼠标侧键 4、5。可随时重录，按回车保存、Esc 取消。录入时会提示按键冲突，原截图快捷键仍可截图。
+- **设置窗口**　放大侧栏图标和文字，行距随窗口高度调整。搜索「新建文件夹」或「新建文件」可直达对应设置，也可搜索工具栏文字开关。
+- **应用图标**　更新拾贝图标，在 macOS 26 及以上版本使用系统提供的图标轮廓。
+
+**修复**
+
+- **划词翻译**　修复部分网页和聊天窗口中，输入框仍有焦点时读不到正文选区，或无法完整读取跨段落、带格式文字的问题。
+- **划词快捷键**　修复修饰键尚未松开时复制失败或触发其他快捷键的问题。在 macOS 13 上，等取词完成再显示翻译窗口，避免遮挡选中文字。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.4/Shibei-0.5.4-Dev-Universal.dmg" length="34065148" type="application/octet-stream" sparkle:edSignature="BAcmS1ul58Tmn9p/YBRNRtsBzAKD0Usx9lIMOxSTQv/+LAV/xQLlRZkorpNw64+u0gZYXRN/sAfUHij+ZviOBw=="/>
+        </item>
+        <item>
             <title>0.5.3</title>
             <pubDate>Thu, 24 Dec 2026 17:04:16 +0800</pubDate>
             <sparkle:version>18</sparkle:version>
@@ -63,32 +88,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.2/Shibei-0.5.2-Dev-Universal.dmg" length="27331869" type="application/octet-stream" sparkle:edSignature="TB6mItq2Wq+rtumCE6yTnezetmqo0R/Y+VR/+k68gGUAqF9HmeM3AjXtGkfxNLNVLf63Mw/ZZlvIw/CyIYaJAQ=="/>
         </item>
         <item>
-            <title>0.5.1</title>
-            <pubDate>Tue, 22 Dec 2026 11:58:45 +0800</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**新增**
-
-- **演讲模式**　按 ⌥R 或从菜单栏开始演讲。可突出指针、显示点击波纹、开启带拖尾的激光笔。按住左 ⌥ 聚焦指针，再按住 ⇧ 放大局部画面。也可框选固定亮区，移动或缩放后仍能操作框内的应用。
-- **屏幕标注**　演讲时按住右 ⌥ 拖动，笔迹会在 3 秒后淡出。也可画箭头、矩形或使用荧光笔，自定义颜色和笔宽。清除后 3 秒内可撤销，结束演讲后不保留标注。
-- **演讲工具栏与快捷键**　工具栏可收起、拖动和贴边吸附。可在设置中自定义按键和触发方式。截图、框选识别或录屏时会暂时隐藏演讲工具，演讲期间暂缓弹出更新提醒。
-- **截图自动去水印**　在「更多工具」中可识别并去除重复斜排的浅灰水印，支持纯色、细纹、表格和插画等背景。按 Esc 取消，按 ⌘Z 撤销。选择「恢复原水印」可保留后续标注。
-- **Emoji 贴纸**　新增 24 款表情贴纸。可用左右方向键切换「标注」和「Emoji」，下次打开时保留上次选择的分类。
-- **记事本 JSON 折叠**　点击行号旁的箭头可折叠多行对象和数组，包括日志中的 JSON。查找或跳转时自动展开目标位置，复制和保存时保留完整内容。
-
-**优化**
-
-- **记事本保存方式变更**　记事本不再自动保存或恢复草稿。**升级前请先将需要保留的旧草稿保存为文件。** 关闭标签或退出时，未保存的文档会提示「保存」「不保存」或「取消」。
-- 改进 Markdown 源码视图折叠文末章节时的行号和行高显示。
-
-**修复**
-
-- 修复从终端复制 JSON 时，键名或字符串被换行截断导致格式化失败的问题。若还有其他语法错误，仍会标出原文中的错误位置。
-]]></description>
-            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.1/Shibei-0.5.1-Dev-Universal.dmg" length="26807373" type="application/octet-stream" sparkle:edSignature="q+M//cdq+nTBluc/Fp5f070oEtYBQni0nTKGi5MktQftMBI6ipRi0i3FhGVmZxueYh0NXOxhqwvcbMq31dgTCw=="/>
-        </item>
-        <item>
             <title>0.4.4</title>
             <pubDate>Wed, 16 Dec 2026 13:46:45 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -131,6 +130,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jScvtSB2mfVe9vpWWWpzzlKNvL3QnARbTbV9Q03QvJLb6kW1SkBzMqntNJRGPl/ZnwB4Til6Thg31XVlkrrXDA==
-length: 12569
+edSignature: yVgHBSuzvLG+/0+Z9mvqCRfQ6zytJ0RsCygdMRZIYO1qv7ITdwaE5NajAfkzcSxxRUS105NkEdrupljgCU/JAg==
+length: 12357
 -->

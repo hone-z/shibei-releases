@@ -7,6 +7,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>拾贝</title>
         <sparkle:bundleIdentifier>io.github.hone-z.shibei</sparkle:bundleIdentifier>
         <item>
+            <title>0.5.5</title>
+            <pubDate>Wed, 30 Dec 2026 17:58:39 +0800</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**新增**
+
+- **压缩与解压**　从菜单栏、访达右键或「打开方式」浏览 ZIP、7z、RAR 等压缩包。可搜索和排序、进入嵌套包、按空格预览图片、文本和 PDF、检查完整性，或将所选项目拖到访达。
+- **批量打包与解压**　支持合并或分别创建 ZIP、7z，可加密、分卷和设置压缩级别。批量解压时可复用本批次密码，自动识别分卷和旧版 ZIP 文件名编码。任务列表支持查看进度和取消。
+- **压缩包设置**　可选默认打开应用、从访达打开时直接解压、完成后关闭浏览窗口或显示结果。支持自定义保存位置、智能建文件夹、重名处理和系统文件过滤。
+- **应用卸载**　查看磁盘和应用占用，按名称或标识符搜索、按大小排序。选中应用后深度扫描缓存、日志、配置和插件，可在访达核对路径。共享项目受保护，个人数据需手动勾选。确认卸载会永久删除所选项目，无法撤销。
+- **残留清理**　可单独扫描应用残留，补查其他安装位置。归属不明的项目仅供查看，确认清理的残留会移到废纸篓。
+- **清洁模式**　让所有显示器变黑，暂时屏蔽常规键鼠和触控板输入。同时按住左右 Shift 3 秒后松开即可退出，连按三次 Esc 可查看提示。5 分钟后自动退出。
+- **计算器结果引用**　双击结果可引用到当前算式，悬停查看来源。修改来源后，相关算式和合计会跟着更新。失效或循环引用会标明。
+- **记事本代码编辑**　自动识别并高亮 SQL、JSON、Python、JavaScript、Swift 等代码。支持格式化常用 Oracle 和 MySQL 语句，可处理选区或全文。SQL 文件按 ⇧⌘J 即可排版。
+- **快捷键失效提醒**　同一应用在后台持续占用安全输入约 30 秒时，菜单栏图标会显示感叹号。打开菜单可查看应用名称和处理方法。
+
+**优化**
+
+- **计算器**　精简窗口和合计栏，新工作表排在顶部。单击结果后按 ⌘C 复制，点击合计直接复制。关闭独立程序坞图标后，点到窗口外或切换应用会保存并收起，点图钉可保持置顶。
+- **记事本**　双击 JSON 对象的大括号或多行对象起始行的空白处，可选中整个对象。
+- **贴图与贴图库**　选中后按 ⌘C 即可复制带标注的原尺寸图片，窗口保持打开。从贴图库重新贴出图片时，图片会从缩略图位置展开。
+- **截图与录屏**　工具切换、贴纸和选项展开更流畅。长截图只展开新增区域，拼接未对齐时突出提示。调整录屏聚焦倍率后自动预览，连续调节时只预览最后的设置。
+- **识字与翻译**　原图展开和收起时文字布局更稳定。悬停可高亮识别区域，复制文字后在原处显示反馈。
+- **图片与音视频**　快速翻看大图时优先显示已有缩略图。优化播放列表、章节、均衡器和转写面板的切换，减少实时转写时的重复滚动。
+- **窗口与操作反馈**　优化剪贴板长列表的筛选和键盘选择。快速重开剪贴板或悬浮网页时可中断收起动画。保存常用语后会高亮该条目。改进 Markdown 折叠、演讲工具栏展开和窗口切换动效，跟随系统「减少动态效果」设置。
+- **设置与访达**　关闭固定保存目录时收起路径，重新开启后保留原目录。更改保存目录或快捷键后显示提示。调整常用目录时保留滚动位置和键盘焦点，展开校验值时保持比对框位置稳定。
+
+**修复**
+
+- 修复启动截图时剪贴板或常用语面板可能提前收起，以及这些面板和访达文件夹图标选择器难以整窗选中的问题。
+- 修复桌面长贴图放大后拖到屏幕边缘就无法继续移动的问题。现在可将两端拖过屏幕边缘，并保留一小段方便拖回。
+]]></description>
+            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.5/Shibei-0.5.5-Dev-Universal.dmg" length="39701031" type="application/octet-stream" sparkle:edSignature="P6VtsSjv2h7L2d4uaku+qkz/Hni4TNvn+jPIIBYY8cEqXS+Lz3tEvoZgBxJKKc0Pbh9iU1ZCp4S9XISnYIX+BA=="/>
+        </item>
+        <item>
             <title>0.5.4</title>
             <pubDate>Fri, 25 Dec 2026 13:53:46 +0800</pubDate>
             <sparkle:version>19</sparkle:version>
@@ -61,33 +97,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.3/Shibei-0.5.3-Dev-Universal.dmg" length="32257882" type="application/octet-stream" sparkle:edSignature="2AQ6lD2+RFK34pPEmCqOV53z6l41ZjgysR6HIk7bNkVmQiJMG6wOx8yx2qynypXHYd8E4WCdcR9sx+WKz0swDg=="/>
         </item>
         <item>
-            <title>0.5.2</title>
-            <pubDate>Wed, 23 Dec 2026 15:52:16 +0800</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**新增**
-
-- **访达超级右键**　在「设置 → 超级右键 → 管理扩展…」中启用「拾贝超级右键」。右键点按访达空白处或文件夹，即可新建纯文本、Excel、Word 或 Markdown 文件。重名时自动编号，可按需隐藏文件类型。
-- **批量文件操作**　可批量拷贝名称或完整路径，每项一行。右键点按空白处可拷贝当前文件夹的信息。在「发送文件到」中，可将文件和文件夹复制或移动到常用目录，也可临时选择目标。重名时不覆盖，文件处理中退出拾贝会有提示。
-- **快速进入**　从访达右键菜单用拾贝记事本或 Markdown 编辑器打开文档，直接在 Markdown 侧栏浏览文件夹，或用终端、Tabby 进入对应目录。可单独隐藏各入口，未安装的应用自动隐藏。
-- **鼠标侧键**　在「设置 → 鼠标增强」中，可分别设置侧键 4、5 的点按和拖移操作。支持显示桌面、切换空间、打开调度中心、查看应用窗口及后退和前进。拖移切换空间或查看窗口时可跟手预览，松手时进度达到 20% 即确认，拖回可取消。
-- **滚轮增强**　普通鼠标滚轮支持三档平滑滚动、方向反转和 0.5 至 3 倍速度。连续快滚后逐渐减速，反向滚动或点击鼠标可打断滑行。可在 Safari 中用水平滚轮后退或前进，触控板保持原有行为。
-- **鼠标增强开关**　可暂停并保留侧键和滚轮配置，也可恢复默认值。
-- **SQL 脚本**　可在记事本设置中单独指定 .sql 文件的系统默认打开应用。
-
-**优化**
-
-- 侧键快捷键与鼠标增强设置冲突时会提示。带修饰键的组合仍可使用，暂停鼠标增强也不会停用单独绑定的快捷键。
-- 截图工具栏缩短了「说明」「箭头」「更多」「更新」等按钮的文字，悬停可查看完整名称。切换工具时按钮位置保持不变，原「自动去水印」和「恢复原水印」简化为「去水印」和「还原」。
-
-**修复**
-
-- 修复编辑截图或贴图文字时，置顶贴图可能挡住输入框或截获鼠标点击的问题。中文输入法候选窗仍可正常显示。
-]]></description>
-            <enclosure url="https://github.com/hone-z/shibei-releases/releases/download/v0.5.2/Shibei-0.5.2-Dev-Universal.dmg" length="27331869" type="application/octet-stream" sparkle:edSignature="TB6mItq2Wq+rtumCE6yTnezetmqo0R/Y+VR/+k68gGUAqF9HmeM3AjXtGkfxNLNVLf63Mw/ZZlvIw/CyIYaJAQ=="/>
-        </item>
-        <item>
             <title>0.4.4</title>
             <pubDate>Wed, 16 Dec 2026 13:46:46 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -130,6 +139,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: N28sgiXOgE+xgoE4qUvlq0q2DjuwjhdxLpCtWSNbgDPsXRNzVT/hC3IbNh/tnnE35oR8DHs1YJm26JUr7rTZBg==
-length: 12357
+edSignature: bwPl0ypywoBAYGivsphkpFOWwgOnQ7VJgq52N+uFm7dFbXRQFq7uczieaXkKj1mFbVX4WC4/wCNOH2Oh6vp0AA==
+length: 14082
 -->
